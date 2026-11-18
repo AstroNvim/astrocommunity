@@ -2,15 +2,14 @@
 return {
   {
     "Julian/lean.nvim",
-    ft = { "lean" },
+    event = { "BufReadPre *.lean", "BufNewFile *.lean" },
     opts = {
-      lsp = {
-        on_attach = function(...)
-          local astrolsp_avail, astrolsp = pcall(require, "astrolsp")
-          if astrolsp_avail then astrolsp.on_attach(...) end
-        end,
-      },
       mappings = true,
     },
+    init = function(plugin)
+      local opts = require("lazy.core.plugin").values(plugin, "opts", false)
+      vim.g.lean_config = vim.tbl_deep_extend("force", opts, vim.g.lean_config or {})
+    end,
+    config = function() end,
   },
 }
