@@ -1,6 +1,6 @@
 # deja-vu
 
-Local session recall, line-level AI blame, diagnostic fix lookup, and cross-agent handoff across 43 coding agents.
+Claude Code, Codex & Cursor memory — local MCP memory, session history search & coding agent handoff.
 
 **Note**: requires the [`deja` CLI](https://github.com/vshulcz/deja-vu) (`brew install deja-vu`) on your `$PATH`.
 
