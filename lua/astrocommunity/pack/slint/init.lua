@@ -1,5 +1,4 @@
 return {
-  -- Slint filetype detection
   {
     "AstroNvim/astrocore",
     optional = true,
@@ -12,8 +11,6 @@ return {
       },
     },
   },
-
-  -- Slint Treesitter parser
   {
     "nvim-treesitter/nvim-treesitter",
     optional = true,
@@ -23,8 +20,6 @@ return {
       end
     end,
   },
-
-  -- Slint language server
   {
     "WhoIsSethDaniel/mason-tool-installer.nvim",
     optional = true,
