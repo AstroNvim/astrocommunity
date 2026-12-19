@@ -1,4 +1,3 @@
-local opencode_cmd = "opencode"
 ---@type snacks.terminal.Opts
 local terminal_opts = { win = { position = "right", enter = false } }
 
@@ -20,7 +19,7 @@ return {
             ---@type opencode.Opts
             opencode_opts = {
               server = {
-                start = function() require("snacks.terminal").open(opencode_cmd, terminal_opts) end,
+                start = function() require("snacks.terminal").open("opencode", terminal_opts) end,
               },
             },
           },
@@ -35,7 +34,7 @@ return {
         local prefix = "<Leader>O"
         maps.n[prefix] = { desc = require("astroui").get_icon("OpenCode", 1, true) .. "OpenCode" }
         maps.n[prefix .. "t"] = {
-          function() require("snacks.terminal").toggle(opencode_cmd, terminal_opts) end,
+          function() require("snacks.terminal").toggle("opencode", terminal_opts) end,
           desc = "Toggle embedded",
         }
         maps.n[prefix .. "a"] = {
