@@ -1,5 +1,6 @@
 return {
   "vshulcz/deja-vu",
+  main = "deja",
   cmd = {
     "DejaRecall",
     "DejaLast",
