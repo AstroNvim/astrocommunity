@@ -23,7 +23,14 @@ return {
                 exclude = {
                   ".direnv",
                   ".git",
+                  ".github",
+                  ".gitlab",
+                  ".jj",
+                  ".venv",
+                  "bin",
+                  "node_modules",
                   "target",
+                  "venv",
                 },
               },
               check = {
