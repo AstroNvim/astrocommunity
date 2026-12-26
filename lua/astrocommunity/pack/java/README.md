@@ -43,7 +43,7 @@ Here is a simple example:
         format = {
           enabled = true,
           settings = { -- you can use your preferred format style
-            url = "https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml",
+            url = "https://raw.githubusercontent.com/google/styleguide/eaa0a05ec282e893ba314f1e6aeb9ef9f6674249/eclipse-java-google-style.xml",
             profile = "GoogleStyle",
           },
         },
